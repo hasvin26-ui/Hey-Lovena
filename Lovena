@@ -1,0 +1,61 @@
+git remote add origin https://github.com/hasvin26-ui/Hey-Lovena.git
+git branch -M main
+git push -u origin mainecho "# Hey-Lovena" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/hasvin26-ui/Hey-Lovena.git
+git push -u origin main
+## 🚀 Getting Started
+
+### 1. Create the Repository
+- Go to https://github.com/new
+- Name it `Lovena`
+- Make it **Public** (required for GitHub Pages)
+- Check "Add a README file"
+- Click "Create repository"
+
+### 2. Add the Files
+Upload these files to your repository:
+- `index.html`
+- `style.css`
+- `script.js`
+
+### 3. Enable GitHub Pages
+1. Go to your repository **Settings**
+2. Scroll to **Pages** section
+3. Select "Deploy from a branch"
+4. Choose `main` branch and save
+
+### 4. Your Site is Live! 🎉
+Visit: `https://yourusername.github.io/Lovena/`
+
+## ✏️ Customization
+
+### Update Your Info
+Edit `index.html`:
+- Change the title in the hero section
+- Update the about section with your bio
+- Add your project details
+- Update contact links (email, GitHub, etc.)
+
+### Change Colors
+Edit `style.css`:
+- Find the gradient colors: `#667eea` and `#764ba2`
+- Replace with your favorite colors
+
+### Add More Content
+Simply duplicate the project card or section structures and customize them!
+
+## 📧 Contact
+
+Update the contact section with your actual email and social media links.
+
+## 📝 License
+
+This project is open source and available under the MIT License.
+
+---
+
+Made with ❤️ by Lovena
